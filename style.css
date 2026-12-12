@@ -21,9 +21,27 @@ body{
     flex-direction: row;
     justify-content: space-evenly;
     position: fixed;
+    font-size: 30px;
 }
 
 .puzzle{
     flex-direction: row;
     justify-content: space-evenly;
+}
+
+.x{
+    display: flex;
+}
+
+input{
+    margin-left: 30px;
+}
+
+.equation{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#secret1{
+    display: none;
 }
