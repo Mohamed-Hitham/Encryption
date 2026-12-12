@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+h1{
+    text-align: center;
+    font-size: 3vw;
+}
+
+body{
+    background-color: rgb(147, 255, 141);
+}
+
+.puzzles{
+    width: 100vw;
+    height: 50vh;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    position: fixed;
+}
+
+.puzzle{
+    flex-direction: row;
+    justify-content: space-evenly;
+}
